@@ -1,5 +1,5 @@
 # EX No.6.2.DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
-## DATE:
+## DATE:23-11-2026
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -10,44 +10,27 @@ To Design the various parts of a mechanical component and assemble it using a bo
 3. 4 GB of RAM (integrated graphics recommend 6 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## COMMANDS USED:
-### Align: 
-The Align tool allows you to align, distribute or organize selected elements, annotations, tags and text along the axis you specify. Furthermore, the Arrange feature will automatically neatly place your tags around the current view.
-The Align plug-in for Autodesk® Revit® can help to save time while producing complex drawings with large sets of annotation.
-Just select a few elements and the Align tool will sort them for you.
-
-### Derive:
-Insert design elements such as Components, Bodies, Sketches, Work geometry, Flat patterns or parameters from another design.
-The inserted elements update with changes to the original design
-
-### Move: Moves the selected face, body, sketch, or construction geometry a specified distance or angle.
-Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
-
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
-
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
-
-### STEP 3: 
-We place the base model onto the X-Y plane.
-
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
-
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
-
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
-
-## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
+1. Create the Seat Base: Start a new sketch on the top (XZ) plane, draw a rectangle for the seat, and use the Extrude tool to give it thickness, saving it as Component1.
+2. Model the Front Legs: Create a sketch on the bottom face of the seat, draw two square profiles at the front corners, and Extrude them downward to form the front legs.
+3. Add the Side and Front Aprons: Sketch the horizontal support rails (aprons) connecting the front legs and theback edge beneath the seat, then Extrude them to
+reinforce the base.
+4. Create the Backrest Posts (Component2): Start a new component (Component2), sketch the tall vertical rear leg/ backrest post on the back corner, and Extrude it both upward for the backrest and downward to match the front leg height.
+5. Mirror or Duplicate the Second Post: Use the Mirror tool (or copy/paste as a new component) across the center plane of the chair to create the opposite rear post
+(Component3).
+6. Build the Top Backrest Rail: Create a new component (Component4), sketch a horizontal rectangle between the upper ends of the two rear posts, and Extrude it to form the top rail.
+7. Add the Vertical Slats: Sketch evenly spaced vertical slats between the seat base and the top backrest rail, then Extrude them to complete the backrest support.
+8. Apply Fillets or Chamfers: Select the sharp outer edges of the seat, legs, and backrest using the Fillet or Chamfertool under the Modify menu to smooth the edges.
+9. Assemble with Rigid Joints: Use the Joint tool under the Assemble menu (set to Rigid motion) to lock the seat, rear posts, and backrest rails together, as indicated by the joint icons on the model.
+10. After finishing the sketch, switch to drawing mode to plot the sketch in ISO standard.
 
 ## OUTPUT:
+<img width="1920" height="1080" alt="Screenshot (35)" src="https://github.com/user-attachments/assets/3cc23d44-a992-4e1f-8012-885049513ed5" />
+
+## SKETCH:
+<img width="1227" height="864" alt="image_7f963016" src="https://github.com/user-attachments/assets/9e9e0028-a445-4ab6-b595-b87433d1a948" />
+
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
